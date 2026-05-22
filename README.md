@@ -37,9 +37,9 @@ pip install -r backend/requirements.txt
 pip install -r frontend/requirements.txt
 ```
 
-### 2. Download Model Weights
+### 2. Model Weights
 
-Download the pre-trained weights and place them in the project root:
+Place trained weights in the project root with this structure:
 
 ```
 coffee-disease-ai/
@@ -49,9 +49,7 @@ coffee-disease-ai/
 └── ...
 ```
 
-**Where to download:**
-- Model weights are available at: [Google Drive / Kaggle / etc.]
-- See [weights/README.md](weights/README.md) for detailed model descriptions
+See [weights/README.md](weights/README.md) for model descriptions. If weights are missing, the backend falls back to pretrained checkpoints.
 
 ### 3. Configure Environment
 
@@ -161,22 +159,6 @@ Input Image
 Output: Mask + Boxes + Disease List + Confidence Scores
 ```
 
-### Backend Implementation Details
-
-✅ **Features:**
-- Environment-based configuration (no hardcoded paths)
-- Proper error handling with graceful fallbacks
-- CORS middleware for frontend integration
-- Structured logging for debugging
-- Model loading with validation
-- Mixed precision inference (GPU optimized)
-
-✅ **What's Been Validated:**
-- Model loading from environment variables
-- API health checks
-- CORS enabled for frontend
-- All required dependencies pinned with versions
-- No hardcoded Kaggle/local paths in production code
 
 ## 📚 Model Details
 
@@ -203,17 +185,6 @@ For training and experimentation:
 
 **Note:** These notebooks are designed for **Kaggle environment** with hardcoded Kaggle dataset paths. They contain the complete training pipeline and can be adapted for local datasets by changing the path variables in the first cells.
 
-## ✅ Production Status
-
-| Component | Status | Notes |
-|-----------|--------|-------|
-| **Backend API** | ✅ Production Ready | FastAPI with proper error handling, logging, CORS, and env-based config |
-| **Frontend UI** | ✅ Production Ready | Streamlit app with env configuration, no hardcoded API URL |
-| **Models** | ✅ Ready | UNet + YOLOv8 ensemble with fallback to pretrained if weights missing |
-| **Deployment** | ⚠️ Manual | Documented in [DEPLOYMENT.md](DEPLOYMENT.md) for local/cloud setup |
-| **Testing** | ⚠️ Recommended | Consider adding pytest suite for regression testing |
-| **Documentation** | ✅ Complete | README, API docs, deployment guide, contributing guidelines |
-
 ## 🔧 Development
 
 ### Install Dependencies
@@ -238,29 +209,5 @@ black backend/ frontend/
 
 See [backend/requirements.txt](backend/requirements.txt) and [frontend/requirements.txt](frontend/requirements.txt) for full dependency list.
 
-## 🤝 Contributing
-
-Contributions welcome! Please:
-
-1. Create a feature branch (`git checkout -b feature/my-feature`)
-2. Make your changes and test locally
-3. Submit a pull request with a clear description
-
-## 📄 License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Dataset:** Kaggle Coffee Leaf Diseases + BRACOL (expert annotations)
-- **Models:** segmentation-models-pytorch + Ultralytics YOLOv8
-- **Infrastructure:** PyTorch, FastAPI, Streamlit
-
-## 📧 Contact
-
-For questions or issues, please open a GitHub issue or contact the maintainers.
-
----
 
 **Last Updated:** May 2026  
-**Status:** Production-ready
