@@ -1,6 +1,6 @@
 # ☕ Coffee Leaf Disease Detection & Segmentation
 
-A production-ready computer vision system for detecting and segmenting coffee leaf diseases using an **ensemble of UNet segmentation** and **YOLOv8 object detection** models.
+A computer vision system for detecting and segmenting coffee leaf diseases using an **ensemble of UNet segmentation** and **YOLOv8 object detection** models.
 
 ## 🎯 Features
 
