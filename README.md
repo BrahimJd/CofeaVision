@@ -26,7 +26,7 @@ A computer vision system for detecting and segmenting coffee leaf diseases using
 
 ```bash
 git clone <repo-url>
-cd coffee-disease-ai
+cd CofeaVision
 
 # Create a virtual environment
 python -m venv venv
@@ -42,7 +42,7 @@ pip install -r frontend/requirements.txt
 Place trained weights in the project root with this structure:
 
 ```
-coffee-disease-ai/
+CofeaVision/
 ├── best_coffee_model.pth           # UNet segmentation
 ├── yolo_bracol/weights/best.pt     # YOLOv8 for Miner (specialist)
 ├── yolo_kaggle/weights/best.pt     # YOLOv8 for Rust/Phoma/Cercospora
