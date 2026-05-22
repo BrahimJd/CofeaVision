@@ -1,0 +1,19 @@
+# Core ML/CV frameworks
+torch==2.1.2
+torchvision==0.16.2
+ultralytics>=8.0.0
+segmentation-models-pytorch>=0.3.3
+
+# Image processing
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+albumentations>=1.4.0
+numpy>=1.24.0
+
+# API
+FastAPI>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Utilities
+python-dotenv>=1.0.0
